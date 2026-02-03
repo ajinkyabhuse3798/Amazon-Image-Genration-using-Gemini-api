@@ -1,0 +1,609 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`buildAnalysisPrompt snapshot: analysis prompt 1`] = `
+"Analyze this perfume bottle image for brand kit extraction.
+
+Extract the following and return as valid JSON:
+
+1. COLORS (3-6 dominant hex codes):
+   - Primary bottle/cap color
+   - Label colors
+   - Accent colors
+   - Background-safe light color
+
+2. STYLE FLAGS (choose applicable):
+   - minimal OR ornate
+   - rounded OR sharp
+   - modern OR classic
+
+3. TEXT STYLE RECOMMENDATION:
+   - fontWeight: 300 (light), 400 (regular), or 600 (bold)
+   - letterSpacing: tight, normal, or wide
+   - textCase: uppercase, titlecase, or lowercase
+   - maxWordsPerBlock: 3-6
+
+4. LAYOUT RULES:
+   - safeMarginPercent: 10-20
+   - alignment: left, center, or right
+   - spacing: compact, balanced, or airy
+
+5. DESCRIPTION:
+   Brief description of the bottle design aesthetic.
+
+Return ONLY valid JSON in this exact format:
+{
+  "colors": ["#hex1", "#hex2", "#hex3", "#hex4"],
+  "styleFlags": ["flag1", "flag2"],
+  "textStyle": {
+    "fontWeight": 400,
+    "letterSpacing": "normal",
+    "textCase": "titlecase",
+    "maxWordsPerBlock": 5
+  },
+  "layoutRules": {
+    "safeMarginPercent": 12,
+    "alignment": "center",
+    "spacing": "balanced"
+  },
+  "description": "Brief description"
+}"
+`;
+
+exports[`buildBrandAwareSystemBlock snapshot: brand system block 1`] = `
+"=== BRAND IDENTITY SYSTEM ===
+
+COLOR PALETTE:
+Primary: #2C1810
+Accent: #D4A574
+Full palette: #2C1810, #D4A574, #8B4513, #F5E6D3, #1A0F0A, #C9B896
+Safe background: #F5E6D3
+
+VISUAL STYLE:
+Clean, uncluttered compositions with generous whitespace
+Crisp edges and precise geometric forms
+Contemporary aesthetic with current design trends
+
+TEXT GUIDELINES:
+- Font weight: Light (300)
+- Letter spacing: generous spacing
+- Text case: ALL CAPS
+- Maximum 4 words per text block
+- Short, impactful phrases only
+
+LAYOUT RULES:
+- Safe margins: 15% from edges
+- Alignment: center
+- Spacing density: airy
+
+QUALITY STANDARD:
+- Premium product photography aesthetic
+- Luxury brand positioning
+- High-end fashion editorial style
+- Professional studio lighting
+- Sharp focus on key elements
+- Color accuracy and consistency
+
+=== END BRAND IDENTITY ==="
+`;
+
+exports[`buildBrandMoodPrompt snapshot: brand mood prompt 1`] = `
+"=== BRAND IDENTITY SYSTEM ===
+
+COLOR PALETTE:
+Primary: #2C1810
+Accent: #D4A574
+Full palette: #2C1810, #D4A574, #8B4513, #F5E6D3, #1A0F0A, #C9B896
+Safe background: #F5E6D3
+
+VISUAL STYLE:
+Clean, uncluttered compositions with generous whitespace
+Crisp edges and precise geometric forms
+Contemporary aesthetic with current design trends
+
+TEXT GUIDELINES:
+- Font weight: Light (300)
+- Letter spacing: generous spacing
+- Text case: ALL CAPS
+- Maximum 4 words per text block
+- Short, impactful phrases only
+
+LAYOUT RULES:
+- Safe margins: 15% from edges
+- Alignment: center
+- Spacing density: airy
+
+QUALITY STANDARD:
+- Premium product photography aesthetic
+- Luxury brand positioning
+- High-end fashion editorial style
+- Professional studio lighting
+- Sharp focus on key elements
+- Color accuracy and consistency
+
+=== END BRAND IDENTITY ===
+
+=== BRAND MOOD / USAGE CONTEXT ===
+
+PRODUCT: Midnight Rose EDP by Luxe Parfums
+VIBE KEYWORDS: romantic, evening, luxurious, mysterious
+
+SCENE CONCEPT:
+Create an evocative, atmospheric image that suggests when and how this fragrance is worn.
+
+USAGE CONTEXT:
+- Time of day: Evening / Night - dramatic lighting, city lights or candlelight
+- Season: All seasons - versatile, timeless appeal
+- Occasion: Special occasions, romantic evenings, date nights
+
+MOOD REQUIREMENTS:
+1. ATMOSPHERIC:
+   - romantic, evening, luxurious, mysterious feeling throughout
+   - Subtle, suggestive rather than literal
+   - Evokes the fragrance experience without showing application
+
+2. PREMIUM AESTHETIC:
+   - Luxury brand positioning
+   - High-end lifestyle imagery
+   - Editorial quality composition
+
+3. BRAND PALETTE INTEGRATION:
+   - Primary tones: #2C1810
+   - Accent highlights: #D4A574
+   - Color grading: Cohesive with brand identity
+   - Avoid colors that clash with palette
+
+4. SCENE ELEMENTS:
+   Dramatic shadows, candlelight or city lights, sophisticated ambiance
+   - Soft textures, intimate scale, warm tones
+   - Deep shadows, intriguing details, enigmatic atmosphere
+   - Premium materials, refined details, opulent textures
+
+5. PRODUCT PLACEMENT:
+   - Perfume bottle featured prominently but naturally
+   - Product label must remain IDENTICAL to reference
+   - Bottle shape must NOT be altered
+   - Elegant positioning that feels organic to scene
+
+IMPORTANT:
+- No people in this image (use lifestyle image for models)
+- Focus on environment, texture, and atmosphere
+- Suggest the world of the fragrance wearer
+- Premium, aspirational, yet attainable aesthetic
+
+TECHNICAL SPECIFICATIONS:
+- Aspect ratio: 4:5 (portrait)
+- Resolution: 1600x2000 pixels
+- Style: Luxury brand campaign, editorial mood photography
+- Lighting: Dramatic yet refined, appropriate for time of day
+
+NEGATIVE: no misspelled text, no random logos, no watermarks, no inaccurate brand name, no price tags, no discount badges, no promotional text, no extra bottles, no changed label, no changed cap, no altered product shape, no distorted proportions, no deformed hands, no blurry elements, no low resolution, no jpeg artifacts, no color banding, no medical claims, no unverified endorsements, no competitor references, no people, no hands, no body parts, no text, no product label changes"
+`;
+
+exports[`buildBrandMoodPrompt snapshot: fresh daytime mood prompt 1`] = `
+"=== BRAND IDENTITY SYSTEM ===
+
+COLOR PALETTE:
+Primary: #2C1810
+Accent: #D4A574
+Full palette: #2C1810, #D4A574, #8B4513, #F5E6D3, #1A0F0A, #C9B896
+Safe background: #F5E6D3
+
+VISUAL STYLE:
+Clean, uncluttered compositions with generous whitespace
+Crisp edges and precise geometric forms
+Contemporary aesthetic with current design trends
+
+TEXT GUIDELINES:
+- Font weight: Light (300)
+- Letter spacing: generous spacing
+- Text case: ALL CAPS
+- Maximum 4 words per text block
+- Short, impactful phrases only
+
+LAYOUT RULES:
+- Safe margins: 15% from edges
+- Alignment: center
+- Spacing density: airy
+
+QUALITY STANDARD:
+- Premium product photography aesthetic
+- Luxury brand positioning
+- High-end fashion editorial style
+- Professional studio lighting
+- Sharp focus on key elements
+- Color accuracy and consistency
+
+=== END BRAND IDENTITY ===
+
+=== BRAND MOOD / USAGE CONTEXT ===
+
+PRODUCT: Pure Elements by Luxe Parfums
+VIBE KEYWORDS: fresh, modern, everyday, clean
+
+SCENE CONCEPT:
+Create an evocative, atmospheric image that suggests when and how this fragrance is worn.
+
+USAGE CONTEXT:
+- Time of day: Morning - soft natural light, fresh atmosphere
+- Season: Spring - fresh, blooming, renewal
+- Occasion: Everyday elegance, casual outings, daily wear
+
+MOOD REQUIREMENTS:
+1. ATMOSPHERIC:
+   - fresh, modern, everyday, clean feeling throughout
+   - Subtle, suggestive rather than literal
+   - Evokes the fragrance experience without showing application
+
+2. PREMIUM AESTHETIC:
+   - Luxury brand positioning
+   - High-end lifestyle imagery
+   - Editorial quality composition
+
+3. BRAND PALETTE INTEGRATION:
+   - Primary tones: #2C1810
+   - Accent highlights: #D4A574
+   - Color grading: Cohesive with brand identity
+   - Avoid colors that clash with palette
+
+4. SCENE ELEMENTS:
+   Fresh blooms, soft morning light, dewy textures
+   - Soft natural light, fresh atmosphere, clean surfaces
+   - Clean lines, bright accents, airy composition
+
+5. PRODUCT PLACEMENT:
+   - Perfume bottle featured prominently but naturally
+   - Product label must remain IDENTICAL to reference
+   - Bottle shape must NOT be altered
+   - Elegant positioning that feels organic to scene
+
+IMPORTANT:
+- No people in this image (use lifestyle image for models)
+- Focus on environment, texture, and atmosphere
+- Suggest the world of the fragrance wearer
+- Premium, aspirational, yet attainable aesthetic
+
+TECHNICAL SPECIFICATIONS:
+- Aspect ratio: 4:5 (portrait)
+- Resolution: 1600x2000 pixels
+- Style: Luxury brand campaign, editorial mood photography
+- Lighting: Dramatic yet refined, appropriate for time of day
+
+NEGATIVE: no misspelled text, no random logos, no watermarks, no inaccurate brand name, no price tags, no discount badges, no promotional text, no extra bottles, no changed label, no changed cap, no altered product shape, no distorted proportions, no deformed hands, no blurry elements, no low resolution, no jpeg artifacts, no color banding, no medical claims, no unverified endorsements, no competitor references, no people, no hands, no body parts, no text, no product label changes"
+`;
+
+exports[`buildLifestylePrompt snapshot: lifestyle prompt (female) 1`] = `
+"=== BRAND IDENTITY SYSTEM ===
+
+COLOR PALETTE:
+Primary: #2C1810
+Accent: #D4A574
+Full palette: #2C1810, #D4A574, #8B4513, #F5E6D3, #1A0F0A, #C9B896
+Safe background: #F5E6D3
+
+VISUAL STYLE:
+Clean, uncluttered compositions with generous whitespace
+Crisp edges and precise geometric forms
+Contemporary aesthetic with current design trends
+
+TEXT GUIDELINES:
+- Font weight: Light (300)
+- Letter spacing: generous spacing
+- Text case: ALL CAPS
+- Maximum 4 words per text block
+- Short, impactful phrases only
+
+LAYOUT RULES:
+- Safe margins: 15% from edges
+- Alignment: center
+- Spacing density: airy
+
+QUALITY STANDARD:
+- Premium product photography aesthetic
+- Luxury brand positioning
+- High-end fashion editorial style
+- Professional studio lighting
+- Sharp focus on key elements
+- Color accuracy and consistency
+
+=== END BRAND IDENTITY ===
+
+=== LIFESTYLE SCENE WITH MODEL ===
+
+PRODUCT: Midnight Rose EDP by Luxe Parfums
+
+MODEL REQUIREMENTS:
+- elegant woman in her early 30s, graceful with refined features, poised and confident, wearing sophisticated designer attire
+- Natural, unstaged appearance
+- Suggesting the fragrance experience without literal application
+- Hands visible but NOT holding the product directly in this scene
+
+SCENE COMPOSITION:
+- Setting: Intimate, refined interior - private lounge, boudoir, or candlelit room
+- Time of day: Evening / Night - dramatic lighting, city lights or candlelight
+- Mood: romantic, evening, luxurious, mysterious
+- Camera style: Editorial fashion photography, shallow depth of field
+- Lighting: Natural with subtle fill, golden hour quality
+
+PRODUCT PLACEMENT:
+- The perfume bottle should be visible in the scene
+- Product label must remain IDENTICAL to the uploaded reference
+- Bottle shape must NOT be altered or distorted
+- Position: Elegant placement on a surface or held naturally
+- Scale: Accurate to real product size
+
+BRAND CONSISTENCY:
+- Color grading aligned with palette: #2C1810, #D4A574, #8B4513
+- Scene elements complement brand aesthetic
+- Premium, aspirational environment
+
+IMPORTANT RESTRICTIONS:
+- NO misleading claims about the fragrance
+- NO celebrity lookalikes or endorsement suggestions
+- NO medical or health benefit implications
+- NO explicit or suggestive content
+- Product must be clearly identifiable
+- Label text must be legible and accurate
+
+TECHNICAL SPECIFICATIONS:
+- Aspect ratio: 4:5 (portrait)
+- Resolution: 1600x2000 pixels
+- Style: High-end editorial, luxury brand aesthetic
+
+NEGATIVE: no misspelled text, no random logos, no watermarks, no inaccurate brand name, no price tags, no discount badges, no promotional text, no extra bottles, no changed label, no changed cap, no altered product shape, no distorted proportions, no deformed hands, no blurry elements, no low resolution, no jpeg artifacts, no color banding, no medical claims, no unverified endorsements, no competitor references, no product label changes, no bottle shape alterations, no misleading endorsements"
+`;
+
+exports[`buildLifestylePrompt snapshot: lifestyle prompt (male) 1`] = `
+"=== BRAND IDENTITY SYSTEM ===
+
+COLOR PALETTE:
+Primary: #2C1810
+Accent: #D4A574
+Full palette: #2C1810, #D4A574, #8B4513, #F5E6D3, #1A0F0A, #C9B896
+Safe background: #F5E6D3
+
+VISUAL STYLE:
+Clean, uncluttered compositions with generous whitespace
+Crisp edges and precise geometric forms
+Contemporary aesthetic with current design trends
+
+TEXT GUIDELINES:
+- Font weight: Light (300)
+- Letter spacing: generous spacing
+- Text case: ALL CAPS
+- Maximum 4 words per text block
+- Short, impactful phrases only
+
+LAYOUT RULES:
+- Safe margins: 15% from edges
+- Alignment: center
+- Spacing density: airy
+
+QUALITY STANDARD:
+- Premium product photography aesthetic
+- Luxury brand positioning
+- High-end fashion editorial style
+- Professional studio lighting
+- Sharp focus on key elements
+- Color accuracy and consistency
+
+=== END BRAND IDENTITY ===
+
+=== LIFESTYLE SCENE WITH MODEL ===
+
+PRODUCT: Dark Oud Intense by Luxe Parfums
+
+MODEL REQUIREMENTS:
+- sophisticated man in his early 30s, well-groomed with refined features, confident and relaxed posture, wearing understated luxury attire
+- Natural, unstaged appearance
+- Suggesting the fragrance experience without literal application
+- Hands visible but NOT holding the product directly in this scene
+
+SCENE COMPOSITION:
+- Setting: Intimate, refined interior - private lounge, boudoir, or candlelit room
+- Time of day: Evening / Night - dramatic lighting, city lights or candlelight
+- Mood: bold, mysterious, evening, sophisticated
+- Camera style: Editorial fashion photography, shallow depth of field
+- Lighting: Natural with subtle fill, golden hour quality
+
+PRODUCT PLACEMENT:
+- The perfume bottle should be visible in the scene
+- Product label must remain IDENTICAL to the uploaded reference
+- Bottle shape must NOT be altered or distorted
+- Position: Elegant placement on a surface or held naturally
+- Scale: Accurate to real product size
+
+BRAND CONSISTENCY:
+- Color grading aligned with palette: #2C1810, #D4A574, #8B4513
+- Scene elements complement brand aesthetic
+- Premium, aspirational environment
+
+IMPORTANT RESTRICTIONS:
+- NO misleading claims about the fragrance
+- NO celebrity lookalikes or endorsement suggestions
+- NO medical or health benefit implications
+- NO explicit or suggestive content
+- Product must be clearly identifiable
+- Label text must be legible and accurate
+
+TECHNICAL SPECIFICATIONS:
+- Aspect ratio: 4:5 (portrait)
+- Resolution: 1600x2000 pixels
+- Style: High-end editorial, luxury brand aesthetic
+
+NEGATIVE: no misspelled text, no random logos, no watermarks, no inaccurate brand name, no price tags, no discount badges, no promotional text, no extra bottles, no changed label, no changed cap, no altered product shape, no distorted proportions, no deformed hands, no blurry elements, no low resolution, no jpeg artifacts, no color banding, no medical claims, no unverified endorsements, no competitor references, no product label changes, no bottle shape alterations, no misleading endorsements"
+`;
+
+exports[`buildMainImagePrompt snapshot: MAIN image prompt 1`] = `
+"=== BRAND IDENTITY SYSTEM ===
+
+COLOR PALETTE:
+Primary: #2C1810
+Accent: #D4A574
+Full palette: #2C1810, #D4A574, #8B4513, #F5E6D3, #1A0F0A, #C9B896
+Safe background: #F5E6D3
+
+VISUAL STYLE:
+Clean, uncluttered compositions with generous whitespace
+Crisp edges and precise geometric forms
+Contemporary aesthetic with current design trends
+
+TEXT GUIDELINES:
+- Font weight: Light (300)
+- Letter spacing: generous spacing
+- Text case: ALL CAPS
+- Maximum 4 words per text block
+- Short, impactful phrases only
+
+LAYOUT RULES:
+- Safe margins: 15% from edges
+- Alignment: center
+- Spacing density: airy
+
+QUALITY STANDARD:
+- Premium product photography aesthetic
+- Luxury brand positioning
+- High-end fashion editorial style
+- Professional studio lighting
+- Sharp focus on key elements
+- Color accuracy and consistency
+
+=== END BRAND IDENTITY ===
+
+=== MAIN PRODUCT IMAGE ===
+
+SUBJECT: Midnight Rose EDP by Luxe Parfums
+SIZE: 100ml
+
+REQUIREMENTS (Amazon Compliance):
+1. Pure white background (RGB 255, 255, 255)
+2. Product occupies 85% or more of frame
+3. Product centered with equal margins
+4. No rotation - product shown upright
+5. Accurate color representation
+6. Sharp focus throughout
+
+FORBIDDEN ELEMENTS:
+- TEXT OVERLAYS
+- PROPS
+- WATERMARKS
+- PACKAGING
+- HANDS
+- HUMAN BODY PARTS
+- REFLECTIONS THAT ALTER LABEL
+- SHADOWS THAT OBSCURE PRODUCT
+- BACKGROUND ELEMENTS
+- DECORATIVE GRAPHICS
+- BADGES OR ICONS
+- BORDERS OR FRAMES
+- COLOR OVERLAYS
+- PRODUCT SHAPE CHANGES
+- MULTIPLE PRODUCTS
+- ACCESSORIES
+
+TECHNICAL SPECIFICATIONS:
+- Aspect ratio: 1:1 (square)
+- Resolution: 2000x2000 pixels minimum
+- Format: PNG with transparency or solid white
+- Color space: sRGB
+
+LIGHTING:
+- Soft, even studio lighting
+- Minimal shadows (small, soft drop shadow acceptable)
+- No harsh highlights that obscure label
+- True color representation
+
+NOTE: The MAIN image must use the actual uploaded product photo.
+Do NOT generate or alter the product appearance.
+Only background removal and placement adjustments are permitted.
+
+NEGATIVE: no misspelled text, no random logos, no watermarks, no inaccurate brand name, no price tags, no discount badges, no promotional text, no extra bottles, no changed label, no changed cap, no altered product shape, no distorted proportions, no deformed hands, no blurry elements, no low resolution, no jpeg artifacts, no color banding, no medical claims, no unverified endorsements, no competitor references, no text overlays, no props, no watermarks, no packaging, no hands, no human body parts, no reflections that alter label, no shadows that obscure product, no background elements, no decorative graphics, no badges or icons, no borders or frames, no color overlays, no product shape changes, no multiple products, no accessories"
+`;
+
+exports[`buildNotesInfographicPrompt snapshot: notes infographic prompt 1`] = `
+"=== BRAND IDENTITY SYSTEM ===
+
+COLOR PALETTE:
+Primary: #2C1810
+Accent: #D4A574
+Full palette: #2C1810, #D4A574, #8B4513, #F5E6D3, #1A0F0A, #C9B896
+Safe background: #F5E6D3
+
+VISUAL STYLE:
+Clean, uncluttered compositions with generous whitespace
+Crisp edges and precise geometric forms
+Contemporary aesthetic with current design trends
+
+TEXT GUIDELINES:
+- Font weight: Light (300)
+- Letter spacing: generous spacing
+- Text case: ALL CAPS
+- Maximum 4 words per text block
+- Short, impactful phrases only
+
+LAYOUT RULES:
+- Safe margins: 15% from edges
+- Alignment: center
+- Spacing density: airy
+
+QUALITY STANDARD:
+- Premium product photography aesthetic
+- Luxury brand positioning
+- High-end fashion editorial style
+- Professional studio lighting
+- Sharp focus on key elements
+- Color accuracy and consistency
+
+=== END BRAND IDENTITY ===
+
+=== NOTES INFOGRAPHIC BACKGROUND ===
+
+PURPOSE: Background for fragrance notes visualization
+
+FRAGRANCE PROFILE:
+TOP (opening): bergamot, pink pepper, pear
+HEART (middle): rose, peony, jasmine
+BASE (lasting): musk, amber, sandalwood, vanilla
+
+DESIGN REQUIREMENTS:
+1. HIERARCHY VISUALIZATION:
+   - Top section (highest): Light, airy, ethereal elements
+   - Middle section (center): Balanced, floral/herbal motifs
+   - Base section (lowest): Rich, deep, grounding elements
+
+2. VISUAL STYLE:
+   - Abstract, elegant representation of scent layers
+   - Subtle gradient from light (top) to deep (bottom)
+   - Incorporate brand colors: #2C1810, #D4A574
+   - Geometric or organic shapes suggesting fragrance notes
+
+3. LAYOUT FOR TEXT OVERLAY:
+   - Leave clear space for three text blocks (top, middle, base)
+   - Each text block area: approximately 20% width, centered
+   - Minimum 15% margin from all edges
+   - Background should not compete with overlaid text
+
+4. ICONOGRAPHY SUGGESTIONS:
+   - Simple, minimal icons representing note categories
+   - Line art style matching brand aesthetic
+   - Icons should be subtle, not dominant
+
+5. NO TEXT IN IMAGE:
+   - Do NOT include any text, labels, or words
+   - All text will be added programmatically later
+   - This ensures perfect spelling and typography
+
+TECHNICAL SPECIFICATIONS:
+- Aspect ratio: 1:1 (square)
+- Resolution: 2000x2000 pixels
+- Style: Clean, sophisticated, premium infographic background
+- Color space: sRGB
+
+TEXT THAT WILL BE OVERLAID (for context only):
+TOP NOTES: bergamot, pink pepper, pear
+MIDDLE NOTES: rose, peony, jasmine
+BASE NOTES: musk, amber, sandalwood, vanilla
+
+Keep text blocks short (3-5 words each maximum).
+
+NEGATIVE: no misspelled text, no random logos, no watermarks, no inaccurate brand name, no price tags, no discount badges, no promotional text, no extra bottles, no changed label, no changed cap, no altered product shape, no distorted proportions, no deformed hands, no blurry elements, no low resolution, no jpeg artifacts, no color banding, no medical claims, no unverified endorsements, no competitor references, no text, no words, no labels, no typography, no letters, no numbers, no paragraphs"
+`;
